@@ -4,7 +4,8 @@ Lean 4 proofs of partial results on [Erdős Problem #643](https://www.erdosprobl
 
 **Author:** Alp Albayrak (Independent Researcher, Istanbul, Turkey; ORCID: `0009-0008-9737-4477`)  
 **Version:** 1.0.0  
-**License:** MIT (`LICENSE`)
+**License:** MIT (`LICENSE`)  
+**Paper:** https://doi.org/10.5281/zenodo.25613139
 
 ## Main Results
 
