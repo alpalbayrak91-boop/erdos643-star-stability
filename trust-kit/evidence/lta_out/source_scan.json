@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "admit": 0,
+    "axiom_decl": 0,
+    "bv_decide": 0,
+    "debug_skipKernelTC": 0,
+    "decide_native": 0,
+    "extern_attr": 0,
+    "implemented_by": 0,
+    "maxHeartbeats_0": 0,
+    "native_decide": 0,
+    "ofReduceBool": 0,
+    "sorry": 0,
+    "unsafe_decl": 0
+  },
+  "files": [],
+  "lean_files": 2
+}

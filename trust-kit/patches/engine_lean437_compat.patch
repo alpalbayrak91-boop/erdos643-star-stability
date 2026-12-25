@@ -1,0 +1,11 @@
+--- a/tool/lean-trust-audit/lean_trust_audit/engine.py
++++ b/tool/lean-trust-audit/lean_trust_audit/engine.py
+@@ -66,7 +66,7 @@
+   let mut mismatch := 0
+   for (m, kind) in auditMods do
+     let some idx := env.getModuleIdx? m | continue
+-    for (c, ci) in env.constants.map₁.toList do
++    for (c, ci) in (env.constants.map₁.fold (init := #[]) fun acc c ci => acc.push (c, ci)) do
+       if c.isInternal then continue
+       if !(ci matches .thmInfo _) then continue
+       if env.getModuleIdxFor? c != some idx then continue

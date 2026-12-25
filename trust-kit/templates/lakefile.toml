@@ -1,0 +1,8 @@
+name = "erdos643_star_stability"
+version = "2.0.0"
+defaultTargets = ["E643"]
+
+[[lean_lib]]
+name = "E643"
+srcDir = "lean"
+roots = ["e643_theorem32_unconditional", "e643_theorem30_d1_witness"]
