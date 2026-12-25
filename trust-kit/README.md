@@ -27,16 +27,20 @@ The frozen package's own `./verify.sh` checks SHA-256 integrity, an 8-pattern st
 
 ## Single-Command Quickstart
 
-1. Download and extract the frozen Zenodo v2.0.0 archive (or clone GitHub `v2.0.0`):
+1. Clone this repository (for `trust-kit/`) and download the frozen Zenodo v2.0.0 archive:
    ```bash
+   git clone https://github.com/alpalbayrak91-boop/erdos643-star-stability.git
    curl -L -o erdos643-v2.0.0.tar.gz \
      "https://zenodo.org/api/records/25618144/files/erdos643-theorem32-unconditional-v2.0.0.tar.gz/content"
    tar -xzf erdos643-v2.0.0.tar.gz
    ```
-2. Run the kit in one command (works even if the kit directory is on a `noexec` mount):
+2. Run the kit in one command (works from any directory, even if the kit is on a `noexec` mount):
    ```bash
-   bash ./verify_e643_trust.sh ./paket_20261224_e643_teori32_unconditional --out ./e643_trust_out
+   bash ./erdos643-star-stability/trust-kit/verify_e643_trust.sh \
+     ./paket_20261224_e643_teori32_unconditional \
+     --out ./e643_trust_out
    ```
+   *(If you are already inside `erdos643-star-stability/trust-kit`, run `bash ./verify_e643_trust.sh ../../paket_20261224_e643_teori32_unconditional --out ../../e643_trust_out`.)*
 
 ### Optional Flags
 
