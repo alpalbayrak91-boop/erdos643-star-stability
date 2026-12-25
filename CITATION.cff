@@ -1,22 +1,22 @@
 cff-version: 1.2.0
 message: "If you use this Lean 4 formalization, please cite it using the metadata below."
-title: "Quadratic star-stability for 3-graphs without generalized 4-cycles in Lean 4"
+title: "Unconditional quadratic star-stability for 3-graphs without generalized 4-cycles (Erdős Problem #643): Pure-Init Lean 4 Formalization of Füredi (1984) and Theorems 32A–32B"
 type: software
 authors:
   - family-names: Albayrak
     given-names: Alp
     orcid: "https://orcid.org/0009-0008-9737-4477"
     affiliation: "Independent researcher, Istanbul, Türkiye"
-version: "1.0.0"
-date-released: "2026-12-24"
+version: "2.0.0"
+date-released: "2026-12-25"
 license: MIT
 repository-code: "https://github.com/alpalbayrak91-boop/erdos643-star-stability"
 preferred-citation:
   type: article
-  title: "Quadratic star-stability for 3-graphs without generalized 4-cycles (Erdős Problem #643, t = 3)"
+  title: "Unconditional quadratic star-stability for 3-graphs without generalized 4-cycles (Erdős Problem #643): Pure-Init Lean 4 Formalization of Füredi (1984) and Theorems 32A–32B"
   authors:
     - family-names: Albayrak
       given-names: Alp
       orcid: "https://orcid.org/0009-0008-9737-4477"
   year: 2026
-  doi: 10.5281/zenodo.25613139
+  doi: 10.5281/zenodo.25618144
