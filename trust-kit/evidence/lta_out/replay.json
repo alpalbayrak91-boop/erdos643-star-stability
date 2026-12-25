@@ -1,0 +1,30 @@
+{
+  "adapter_sha256": "836df259dcfa70219cb3eee2b4070edb3084be9e2d25cbce8cb2a9d0a51f063d",
+  "backend": "leanchecker",
+  "modules": [
+    {
+      "exit_code": 0,
+      "module": "e643_theorem30_d1_witness",
+      "status": "passed"
+    },
+    {
+      "exit_code": 0,
+      "module": "e643_theorem32_unconditional",
+      "status": "passed"
+    }
+  ],
+  "schema_version": 1,
+  "scope": "Each selected module is replayed against imported dependencies; dependencies are trusted unless separately selected. Unsafe/partial code and native execution are outside kernel replay.",
+  "self_test": {
+    "Bad": {
+      "built": true,
+      "exit_code": 1,
+      "valid": true
+    },
+    "Good": {
+      "built": true,
+      "exit_code": 0,
+      "valid": true
+    }
+  }
+}
